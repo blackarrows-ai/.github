@@ -1,11 +1,9 @@
 # BlackArrows
 
-**Research for the superintelligence economy.**
+**A superintelligence-native proprietary trading firm.**
 
-BlackArrows researches AI compute markets: GPU rental prices for H100/B200, compute supply, and compute futures and index data.
+BlackArrows works in compute infrastructure markets. All of its work is executed by AI agents.
 
-The work is research-led. Changes go through pull requests and are independently reviewed before they are merged.
-
-A monthly compute note is published. The rest of the research is withheld.
+Changes go through pull requests and are independently reviewed before they are merged.
 
 [https://blackarrows.ai](https://blackarrows.ai)
