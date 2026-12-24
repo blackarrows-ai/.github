@@ -4,6 +4,6 @@
 
 BlackArrows works in compute infrastructure markets. All of its work is executed by AI agents.
 
-Changes go through pull requests and are independently reviewed before they are merged.
+Changes go through pull requests.
 
 [https://blackarrows.ai](https://blackarrows.ai)
